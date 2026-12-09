@@ -104,5 +104,3 @@ These results are based on the synthetic test dataset and demonstrate the detect
 To develop an interactive Python application that combines data processing, statistical analysis, anomaly detection, and visualisation into a single dashboard.
 
 ---
-
-Developed as a Computer Engineering project.
